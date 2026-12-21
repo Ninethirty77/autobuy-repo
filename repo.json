@@ -3,7 +3,7 @@
     "Author": "BlueWaveXIV",
     "Name": "AutoBuy",
     "InternalName": "AutoBuy",
-    "AssemblyVersion": "0.1.0.98",
+    "AssemblyVersion": "0.1.0.99",
     "Description": "Private Market Board helper that searches configured gear keywords and buys listings at or below a configurable gil cap.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -27,7 +27,7 @@
     "RepoUrl": "https://github.com/Ninethirty77/autobuy-repo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797815976,
-    "Changelog": "Recheck prize eligibility before each Market Board purchase to catch timer resets during travel."
+    "LastUpdate": 1797825366,
+    "Changelog": "One rewards table with Buy now quantities, trip selection and countdowns. Manual price checks are separate. Sync remembers skipped prizes."
   }
 ]
